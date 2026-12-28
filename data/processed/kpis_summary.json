@@ -1,0 +1,15 @@
+{
+  "total_carreras_unicas": 32,
+  "convocadas_2025": 18,
+  "convocadas_2026": 6,
+  "variacion_abs_convocadas": -12,
+  "conteo_transiciones": {
+    "Sale en 2026 (SI->NO)": 18,
+    "No convocada": 8,
+    "Entra en 2026 (NO->SI)": 6
+  },
+  "total_costo_hombre_cop": 1935662,
+  "total_costo_mujer_cop": 1996975,
+  "brecha_genero_cop": 61313,
+  "brecha_genero_pct": 3.17
+}

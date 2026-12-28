@@ -1,0 +1,32 @@
+{
+  "validacion_tarifario": {
+    "total_hombre_reportado": 1935662,
+    "total_hombre_calculado_rubros": 1935662,
+    "total_mujer_reportado": 1996975,
+    "total_mujer_calculado_rubros": 1996975,
+    "diferencia_psicofisicos_cop": 61313,
+    "brecha_total_cop": 61313,
+    "explicado_100pct_por_psicofisicos": true
+  },
+  "simulacion_planeacion_supuesto": {
+    "n_simulaciones": 10000,
+    "rango_cupos_hipoteticos": [
+      20,
+      120
+    ],
+    "rango_prop_mujeres_hipotetico": [
+      0.3,
+      0.7
+    ],
+    "costo_total_cohorte_cop": {
+      "p05": 49004680,
+      "p50": 136319763,
+      "p95": 226647788
+    },
+    "impacto_brecha_genero_cohorte_cop": {
+      "p05": 674443,
+      "p50": 2023329,
+      "p95": 4046658
+    }
+  }
+}

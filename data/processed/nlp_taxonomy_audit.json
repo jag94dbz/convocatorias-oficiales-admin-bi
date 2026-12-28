@@ -1,0 +1,49 @@
+{
+  "total_areas": 6,
+  "distribucion_areas": {
+    "Ingeniería y Arquitectura": 13,
+    "Ciencias de la Salud": 6,
+    "Ciencias Sociales, Jurídicas y Humanas": 5,
+    "Ciencias Económicas y Administrativas": 3,
+    "Educación y Ciencias Básicas": 3,
+    "Seguridad y Salud en el Trabajo": 2
+  },
+  "pares_similares_detectados": 7,
+  "top_pares_similares": [
+    {
+      "carrera_a": "INGENIERIA CONTROL Y AUTOMATIZACION O AFINES",
+      "carrera_b": "INGENIERIA MECATRONICA, CONTROL Y AUTOMATIZACION O AFINES",
+      "similitud_coseno": 0.833,
+      "area_a": "Ingeniería y Arquitectura",
+      "area_b": "Ingeniería y Arquitectura"
+    },
+    {
+      "carrera_a": "INGENIERIA INDUSTRIAL",
+      "carrera_b": "INGENIERO EN HIGIENE Y SEGURIDAD INDUSTRIAL",
+      "similitud_coseno": 0.587,
+      "area_a": "Ingeniería y Arquitectura",
+      "area_b": "Ingeniería y Arquitectura"
+    },
+    {
+      "carrera_a": "ADMINISTRACION DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
+      "carrera_b": "PROFESIONAL EN SEGURIDAD Y SALUD EN EL TRABAJO O AFINES",
+      "similitud_coseno": 0.569,
+      "area_a": "Seguridad y Salud en el Trabajo",
+      "area_b": "Seguridad y Salud en el Trabajo"
+    },
+    {
+      "carrera_a": "INGENIERIA ELECTRONICA",
+      "carrera_b": "INGENIERIA MECATRONICA",
+      "similitud_coseno": 0.558,
+      "area_a": "Ingeniería y Arquitectura",
+      "area_b": "Ingeniería y Arquitectura"
+    },
+    {
+      "carrera_a": "INGENIERIA MECATRONICA",
+      "carrera_b": "INGENIERIA MECATRONICA, CONTROL Y AUTOMATIZACION O AFINES",
+      "similitud_coseno": 0.555,
+      "area_a": "Ingeniería y Arquitectura",
+      "area_b": "Ingeniería y Arquitectura"
+    }
+  ]
+}
