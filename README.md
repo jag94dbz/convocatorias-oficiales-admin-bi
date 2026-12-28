@@ -1,4 +1,11 @@
 
+## Tablero interactivo
+
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://convocatorias-oficiales-app-bi-azqitl9fop5jr3wrkxrmvt.streamlit.app/)
+
+- Enlace directo: [https://convocatorias-oficiales-app-bi-azqitl9fop5jr3wrkxrmvt.streamlit.app/](https://convocatorias-oficiales-app-bi-azqitl9fop5jr3wrkxrmvt.streamlit.app/)
+
+
 # Convocatorias Oficiales Administrativos (OCA-52 vs. OCA-53) — BI, Gobernanza de Datos y Simulación
 
 Proyecto de portafolio enfocado en **ingeniería de datos (ETL)**, **gobernanza/NLP aplicado a catálogos**, **modelado SQL**, **análisis de brechas de costos** y **simulación de escenarios presupuestales** sobre el dataset de carreras profesionales convocadas (vigencias 2025 y 2026).
